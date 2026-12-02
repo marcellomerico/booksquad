@@ -91,3 +91,6 @@ app.*.map.json
 # Local build artifacts
 android/build/
 buildServer.json
+
+# Private notes for Claude Code
+CLAUDE.local.md
