@@ -58,8 +58,8 @@ tool/              Release-Build, Prüfskripte, Bild- und Video-Generatoren
 - Edge Functions prüfen JWT bzw. Herkunft (CORS nur `https://booksquad.de`) und Eingaben.
   Der Service-Role-Key existiert nur als Server-Secret.
 - Bilder werden vor dem Upload neu kodiert (Metadaten wie GPS fallen weg).
-- Website: Content-Security-Policy in `site/_headers` (Cloudflare) und `netlify.toml`.
-  Ändert sich das Inline-Skript in `site/index.html`, den sha256-Hash in beiden neu berechnen.
+- Website: Content-Security-Policy in `site/_headers` (Cloudflare Worker `booksquad`, liefert `site/` aus `main`).
+  Ändert sich das Inline-Skript in `site/index.html`, den sha256-Hash dort neu berechnen.
 
 ## Daten der Nutzer
 
